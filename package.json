@@ -1,15 +1,14 @@
 {
   "name": "lunar-info-card",
-  "version": "0.0.5-lit", 
+  "version": "0.0.5-lit",
   "type": "module",
   "main": "lunar-info-card.js",
   "module": "lunar-info-card.js",
   "scripts": {
-    "build": "vite build"
+    "build": "node build.mjs"
   },
   "devDependencies": {
-    "lit": "^3.3.1",
-    "vite": "^7.1.10",
-    "terser": "^5.44.0"
+    "esbuild": "^0.28.2",
+    "lit": "^3.3.1"
   }
 }
